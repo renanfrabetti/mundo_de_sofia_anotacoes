@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172b35">
+<title>O Mundo de Sofia — Guia interativo</title>
+<style>
+:root{--ink:#182b33;--muted:#63737a;--paper:#f4f2ec;--card:#fffefa;--line:#dce2dc;--accent:#a45d37;--teal:#315d60;--soft:#e9eee8;--gold:#f2e7d9}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:var(--ink);color:white;padding:48px 22px 42px}.wrap{max-width:960px;margin:auto}
+.eyebrow,.label{text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;font-weight:800;color:var(--accent)}
+header .eyebrow{color:#c9d5ce}h1{font:clamp(2.3rem,6vw,4rem)/1.05 Georgia,serif;margin:12px 0}
+header p{max-width:720px;color:#dce5df;font-size:1.06rem;margin:12px 0 0}
+main{padding:28px 20px 60px}.intro{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:28px}
+.intro h2,.section-title{font:1.7rem Georgia,serif;margin:5px 0 8px}.intro p{margin:0;color:var(--muted)}
+.callout{border-left:4px solid var(--accent);padding:8px 0 8px 14px;margin-top:15px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:28px 0 14px}.section-head p{color:var(--muted);margin:4px 0 0;font-size:.92rem}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 13px;border-radius:9px;font:inherit;font-size:.86rem;cursor:pointer}button:hover{border-color:var(--teal)}
+.chapter-list{display:grid;gap:11px}
+.chapter{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.chapter[open]{border-color:#b9c9bf;box-shadow:0 5px 18px #172b350b}
+summary{list-style:none;display:flex;align-items:center;gap:14px;padding:16px;cursor:pointer}summary::-webkit-details-marker{display:none}
+.num{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--teal);font-weight:800;font-size:.84rem}
+.chapter-heading{display:flex;flex-direction:column;flex:1;min-width:0}.chapter-name{font-weight:750;font-size:1.05rem}.chapter-teaser{font-size:.86rem;color:var(--muted)}
+.chevron{font-size:1.35rem;color:var(--accent);transition:transform .2s}details[open] .chevron{transform:rotate(180deg)}
+.chapter-body{padding:0 18px 18px 68px;display:grid;gap:12px}
+.detail-block p,.question p,.takeaway p{margin:5px 0 0}
+.detail-block p{color:#3f5158}.question{background:#f3f5f0;border-left:3px solid var(--teal);padding:12px 14px;border-radius:5px}
+.takeaway{background:var(--gold);padding:13px 15px;border-radius:10px}.takeaway p{margin-top:3px}
+.endnote{margin-top:26px;color:var(--muted);font-size:.82rem}
+@media(max-width:600px){header{padding:38px 20px}.chapter-body{padding-left:18px}summary{gap:10px;padding:14px}.chapter-teaser{font-size:.8rem}.section-head{display:block}}
+@media print{body{background:white}header{padding:25px}main{padding:18px}.controls{display:none}.chapter{break-inside:avoid}.chapter:not([open]) .chapter-body{display:grid}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="eyebrow">Guia de leitura · Filosofia</div>
+<h1>O Mundo de Sofia</h1>
+<p>Um guia para compreender as ideias dos capítulos, relacioná-las com a filosofia e perceber como podem ser aplicadas à vida cotidiana.</p></div></header>
+<main class="wrap">
+<section class="intro"><div class="eyebrow">Como usar este guia</div><h2>Abra cada capítulo para aprofundar a ideia.</h2>
+<p>Cada item funciona como um menu expansível. Ao tocar no título, você verá uma explicação mais desenvolvida, a aplicação prática, uma pergunta para reflexão e a principal lição daquele tema.</p>
+<div class="callout"><strong>Objetivo:</strong> não apenas memorizar o que cada filósofo pensou, mas exercitar uma forma mais clara, crítica e organizada de pensar.</div></section>
+<div class="section-head"><div><div class="eyebrow">Sua jornada até aqui</div><h2 class="section-title">Capítulos estudados</h2><p>Toque em qualquer capítulo para abrir ou fechar o conteúdo.</p></div></div>
+<div class="controls"><button type="button" id="expand">Abrir todos</button><button type="button" id="collapse">Fechar todos</button></div>
+<section class="chapter-list" id="chapters">
+
+    <details class="chapter" >
+      <summary>
+        <span class="num">01</span>
+        <span class="chapter-heading"><span class="chapter-name">Jardim do Éden</span><span class="chapter-teaser">O espanto diante da existência</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>O capítulo apresenta a curiosidade como ponto de partida da filosofia. A pergunta sobre quem somos, de onde viemos e por que existe alguma coisa rompe a aceitação automática do mundo.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>Na prática, significa não viver no piloto automático. Quando algo parece óbvio — um hábito, uma regra ou uma opinião — vale perguntar de onde veio e por que é assim.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>O que existe na minha vida que deixei de questionar simplesmente porque sempre foi assim?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>Comece pela pergunta, não pela resposta. A curiosidade abre espaço para aprender.</p></div>
+      </div>
+    </details>
+    <details class="chapter" >
+      <summary>
+        <span class="num">02</span>
+        <span class="chapter-heading"><span class="chapter-name">A Cartola</span><span class="chapter-teaser">A capacidade de se admirar</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>A imagem da cartola representa o mundo como algo extraordinário. A maioria das pessoas se acostuma com a realidade; o filósofo tenta recuperar o olhar de quem vê as coisas pela primeira vez.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>No cotidiano, é observar com atenção, manter a curiosidade e não deixar que a rotina transforme tudo em algo indiferente.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>Em que momento passei a achar normal algo que, na verdade, é surpreendente?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>Preserve a curiosidade. Ela impede que a rotina limite seu pensamento.</p></div>
+      </div>
+    </details>
+    <details class="chapter" >
+      <summary>
+        <span class="num">03</span>
+        <span class="chapter-heading"><span class="chapter-name">Os mitos</span><span class="chapter-teaser">As primeiras explicações sobre o mundo</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>Antes das explicações filosóficas e científicas, muitas sociedades recorriam a narrativas sobre deuses, heróis e forças sobrenaturais para explicar a natureza e a existência.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>Hoje, encontramos versões modernas desse comportamento: boatos, explicações sem evidência e ideias repetidas porque muita gente acredita nelas. É importante perguntar como sabemos que algo é verdadeiro.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>Estou aceitando essa explicação porque existem evidências ou porque ouvi isso muitas vezes?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>Uma explicação conhecida não é necessariamente uma explicação verdadeira.</p></div>
+      </div>
+    </details>
+    <details class="chapter" >
+      <summary>
+        <span class="num">04</span>
+        <span class="chapter-heading"><span class="chapter-name">Filósofos da natureza</span><span class="chapter-teaser">A passagem do mito à razão</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>Os primeiros filósofos procuraram compreender a natureza por meio da observação e do raciocínio. Em vez de recorrer apenas às narrativas mitológicas, buscaram princípios naturais que explicassem a realidade.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>Diante de um problema, procure causas verificáveis. Observe os fatos, compare hipóteses e evite concluir antes de investigar.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>Quais fatos sustentam minha explicação? Que outra causa poderia produzir esse resultado?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>Troque a primeira impressão pela investigação racional.</p></div>
+      </div>
+    </details>
+    <details class="chapter" >
+      <summary>
+        <span class="num">05</span>
+        <span class="chapter-heading"><span class="chapter-name">Demócrito</span><span class="chapter-teaser">A realidade formada por partes fundamentais</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>Demócrito defendia que tudo seria constituído por átomos e vazio. Embora sua concepção não seja idêntica à teoria atómica moderna, foi uma tentativa importante de explicar a matéria por elementos fundamentais.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>Problemas grandes podem ser compreendidos quando são divididos em partes menores. Em vez de olhar apenas para o resultado, investigue os componentes e as relações entre eles.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>Quais são as partes que formam este problema? Se eu entender cada uma, consigo compreender o todo?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>Dividir para compreender: examine os elementos antes de julgar o conjunto.</p></div>
+      </div>
+    </details>
+    <details class="chapter" >
+      <summary>
+        <span class="num">06</span>
+        <span class="chapter-heading"><span class="chapter-name">O destino</span><span class="chapter-teaser">Necessidade, acaso e liberdade</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>O tema provoca uma reflexão sobre o quanto os acontecimentos estão determinados e até que ponto as pessoas podem escolher seus caminhos. A questão envolve responsabilidade, limites e liberdade.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>Nem tudo está sob nosso controlo: contexto, passado e acontecimentos externos influenciam a vida. Ainda assim, podemos avaliar nossas respostas e decisões dentro das circunstâncias disponíveis.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>O que realmente depende de mim nesta situação? Estou gastando energia tentando controlar o que não posso mudar?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>Reconheça os limites sem abrir mão da responsabilidade pelas próprias escolhas.</p></div>
+      </div>
+    </details>
+    <details class="chapter" >
+      <summary>
+        <span class="num">07</span>
+        <span class="chapter-heading"><span class="chapter-name">Sócrates</span><span class="chapter-teaser">Questionar para chegar a uma compreensão melhor</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>Sócrates não se apresentava como alguém que tinha todas as respostas. Por meio do diálogo e de perguntas, examinava as opiniões, revelava contradições e incentivava as pessoas a reconhecer os limites do próprio conhecimento.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>Antes de defender uma opinião, tente explicar as razões que a sustentam. Faça perguntas, escute objeções e esteja disposto a rever sua posição quando encontrar argumentos melhores.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>Eu sei explicar por que penso assim? O que poderia demonstrar que estou errado?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>Reconhecer que não sabe é uma forma de começar a aprender.</p></div>
+      </div>
+    </details>
+    <details class="chapter" >
+      <summary>
+        <span class="num">08</span>
+        <span class="chapter-heading"><span class="chapter-name">Atenas</span><span class="chapter-teaser">O ambiente do debate e da vida pública</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>Atenas é apresentada como um contexto histórico importante para o desenvolvimento da filosofia, com a vida política, a democracia e o debate público. As ideias eram discutidas em espaços de convivência e participação.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>A vida em sociedade exige argumentação, escuta e responsabilidade. Participar não é apenas falar: também é compreender posições diferentes e avaliar decisões que afetam a coletividade.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>Consigo discordar de alguém sem desqualificar a pessoa? Estou ouvindo para compreender ou apenas esperando minha vez de responder?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>O diálogo melhora quando há argumentos, escuta e respeito.</p></div>
+      </div>
+    </details>
+    <details class="chapter" >
+      <summary>
+        <span class="num">09</span>
+        <span class="chapter-heading"><span class="chapter-name">Platão</span><span class="chapter-teaser">A diferença entre aparência e realidade</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>Platão distingue o mundo percebido pelos sentidos do domínio das ideias, associado ao conhecimento mais estável. Sua filosofia convida a desconfiar de aparências e a investigar o que as coisas são em profundidade.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>Uma imagem, uma notícia popular ou uma primeira impressão pode não mostrar a realidade completa. Procure contexto, fontes e fundamentos antes de formar uma conclusão.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>Estou avaliando a realidade ou apenas a aparência que chegou até mim?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>Não confunda aquilo que parece verdadeiro com aquilo que foi examinado.</p></div>
+      </div>
+    </details>
+    <details class="chapter" >
+      <summary>
+        <span class="num">10</span>
+        <span class="chapter-heading"><span class="chapter-name">A Cabana do Major</span><span class="chapter-teaser">A narrativa também faz parte da investigação</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>A Cabana do Major é um elemento da narrativa de O Mundo de Sofia e participa do mistério que envolve a história. Além do conteúdo filosófico, o livro usa acontecimentos e objetos para despertar perguntas no leitor.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>Na vida, acontecimentos aparentemente desconexos podem ganhar outro sentido quando observamos o contexto. É útil separar o que sabemos, o que supomos e o que ainda precisamos descobrir.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>Que pistas tenho de facto? O que estou apenas supondo? Que informação falta para entender a situação?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>Não tire conclusões precipitadas: observe o contexto e diferencie factos de hipóteses.</p></div>
+      </div>
+    </details>
+    <details class="chapter" open>
+      <summary>
+        <span class="num">11</span>
+        <span class="chapter-heading"><span class="chapter-name">Aristóteles</span><span class="chapter-teaser">Organizar para compreender</span></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="chapter-body">
+        <div class="detail-block"><span class="label">O conceito</span><p>Aristóteles procurou dar estrutura ao conhecimento. Observava, comparava, classificava e investigava as causas das coisas. Também desenvolveu estudos em áreas como lógica, ética, política, biologia e metafísica. Sua contribuição foi construir uma maneira sistemática de compreender a realidade.</p></div>
+        <div class="detail-block"><span class="label">Aplicabilidade no dia a dia</span><p>Diante de excesso de informação, separe factos de opiniões, defina os conceitos, classifique os dados e procure as causas antes de decidir. Em vez de acumular informações soltas, organize-as para perceber relações e tirar conclusões mais sólidas.</p></div>
+        <div class="question"><span class="label">Para refletir</span><p>Estou compreendendo a causa de um problema ou apenas observando seus efeitos? Os conceitos estão claros ou estou misturando assuntos diferentes?</p></div>
+        <div class="takeaway"><strong>O que levar deste capítulo</strong><p>Organize o pensamento antes de chegar a uma conclusão. Uma boa decisão depende de conceitos claros e razões bem examinadas.</p></div>
+      </div>
+    </details>
+</section>
+<p class="endnote">Material de apoio à leitura. As explicações são sínteses didáticas dos temas mencionados, não transcrições literais do livro. A interpretação de “A Cabana do Major” considera também sua função na narrativa.</p>
+</main>
+<script>
+const items=[...document.querySelectorAll('.chapter')];
+document.getElementById('expand').addEventListener('click',()=>items.forEach(x=>x.open=true));
+document.getElementById('collapse').addEventListener('click',()=>items.forEach(x=>x.open=false));
+</script>
+</body></html>
